@@ -2,10 +2,29 @@
   "title": "Test customers",
   "description": "Lists 20 customers. Used to test marketplace pages.",
   "slug": "tst-customers",
-  "suggested_roles": ["Sales User"],
+  "suggested_roles": [
+    "Sales User"
+  ],
   "manifest": {
-    "reads": ["Customer"],
-    "writes": [],
-    "requires": { "apps": ["erpnext"], "doctypes": ["Customer"] }
+    "reads": [
+      "Customer"
+    ],
+    "writes": [
+      {
+        "method": "set_value",
+        "doctype": "Customer",
+        "fields": [
+          "customer_name"
+        ]
+      }
+    ],
+    "requires": {
+      "apps": [
+        "erpnext"
+      ],
+      "doctypes": [
+        "Customer"
+      ]
+    }
   }
 }
