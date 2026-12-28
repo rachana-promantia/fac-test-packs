@@ -2,5 +2,9 @@
   "format": 1,
   "name": "Rachana Test Packs",
   "description": "Test repo for checking the FAC marketplace.",
-  "packs": ["test-basics"]
+  "packs": [
+    "test-basics",
+    "broken",
+    "test-unsafe"
+  ]
 }

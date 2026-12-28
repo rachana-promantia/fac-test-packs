@@ -1,0 +1,1 @@
+{ "title": "Read users", "slug": "tst-read-users", "description": "Tries to read the User doctype.", "manifest": { "reads": ["User"], "writes": [], "requires": {} } }

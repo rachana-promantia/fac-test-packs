@@ -1,0 +1,1 @@
+{ "id": "test-unsafe", "title": "Test Unsafe Pack", "description": "Pages that ask for blocked access. Must not install.", "version": "1.0.0", "author": "Rachana", "category": "General", "requires": { "apps": ["erpnext"] } }

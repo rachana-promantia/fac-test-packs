@@ -1,0 +1,1 @@
+{ "title": "Child table", "slug": "tst-child-table", "description": "Tries to write a child table.", "manifest": { "reads": ["Sales Invoice Item"], "writes": [{ "method": "set_value", "doctype": "Sales Invoice Item", "fields": ["rate"] }], "requires": {} } }
