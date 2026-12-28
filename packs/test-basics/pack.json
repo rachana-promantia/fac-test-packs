@@ -1,0 +1,10 @@
+{
+  "id": "test-basics",
+  "title": "Test Basics Pack",
+  "description": "A small pack to test install, update and rollback.",
+  "version": "1.0.0",
+  "author": "Rachana",
+  "icon": "wrench",
+  "category": "General",
+  "requires": { "apps": ["erpnext"] }
+}

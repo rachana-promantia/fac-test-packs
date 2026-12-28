@@ -1,0 +1,8 @@
+{
+  "title": "Test customer summary",
+  "description": "Summarise one customer.",
+  "template_content": "Give me a short summary of customer {{ customer }}: open orders and unpaid invoices.",
+  "arguments": [
+    { "argument_name": "customer", "argument_type": "string", "is_required": 1, "description": "Customer name" }
+  ]
+}

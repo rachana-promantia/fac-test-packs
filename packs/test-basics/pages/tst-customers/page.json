@@ -1,0 +1,11 @@
+{
+  "title": "Test customers",
+  "description": "Lists 20 customers. Used to test marketplace pages.",
+  "slug": "tst-customers",
+  "suggested_roles": ["Sales User"],
+  "manifest": {
+    "reads": ["Customer"],
+    "writes": [],
+    "requires": { "apps": ["erpnext"], "doctypes": ["Customer"] }
+  }
+}
